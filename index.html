@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vocabloom — Support</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --background: #efe3d0;
+        --surface: #faf5ec;
+        --text: #4a3728;
+        --text-secondary: #7a6655;
+        --text-muted: #a08d7a;
+        --border: #e0d3c0;
+        --voca-green: #93a562;
+        --voca-pink: #c9917d;
+        --voca-yellow: #e2c77e;
+        --voca-purple: #9685ac;
+        --voca-orange: #ca9764;
+        --radius: 16px;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Nunito", sans-serif;
+        background: var(--background);
+        color: var(--text);
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      main {
+        max-width: 540px;
+        width: 100%;
+        padding: 48px 24px 64px;
+      }
+
+      .header {
+        text-align: center;
+        margin-bottom: 48px;
+      }
+
+      .logo {
+        width: 96px;
+        height: 96px;
+        margin-bottom: 16px;
+      }
+
+      .app-name {
+        font-family: "Caveat", cursive;
+        font-size: 38px;
+        font-weight: 600;
+        color: var(--text);
+        line-height: 1.1;
+      }
+
+      .tagline {
+        font-size: 15px;
+        color: var(--text-secondary);
+        margin-top: 4px;
+      }
+
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 24px;
+        margin-bottom: 16px;
+      }
+
+      .card h2 {
+        font-size: 17px;
+        font-weight: 700;
+        margin-bottom: 12px;
+        color: var(--text);
+      }
+
+      .card p {
+        font-size: 15px;
+        line-height: 1.6;
+        color: var(--text-secondary);
+      }
+
+      .card a {
+        color: var(--voca-purple);
+        text-decoration: none;
+        font-weight: 600;
+      }
+
+      .card a:hover {
+        text-decoration: underline;
+      }
+
+      .faq-item {
+        border-top: 1px solid var(--border);
+        padding-top: 16px;
+        margin-top: 16px;
+      }
+
+      .faq-item:first-of-type {
+        border-top: none;
+        padding-top: 0;
+        margin-top: 0;
+      }
+
+      .faq-item h3 {
+        font-size: 15px;
+        font-weight: 700;
+        color: var(--text);
+        margin-bottom: 6px;
+      }
+
+      .faq-item p {
+        font-size: 14px;
+        line-height: 1.6;
+        color: var(--text-secondary);
+      }
+
+      .contact-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: var(--voca-purple);
+        color: var(--surface) !important;
+        padding: 12px 24px;
+        border-radius: 12px;
+        font-size: 15px;
+        font-weight: 600;
+        text-decoration: none !important;
+        margin-top: 8px;
+        transition: opacity 0.2s;
+      }
+
+      .contact-link:hover {
+        opacity: 0.9;
+        text-decoration: none !important;
+      }
+
+      footer {
+        text-align: center;
+        padding: 24px;
+        font-size: 13px;
+        color: var(--text-muted);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="header">
+        <div class="app-name">Vocabloom</div>
+        <div class="tagline">Learn vocabulary through photos</div>
+      </div>
+
+      <div class="card">
+        <h2>Contact Us</h2>
+        <p>
+          Have a question, found a bug, or want to share feedback? We'd love to
+          hear from you.
+        </p>
+        <br />
+        <a href="mailto:hazelinchaos@gmail.com" class="contact-link">
+          Email Support
+        </a>
+      </div>
+
+      <div class="card">
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq-item">
+          <h3>What is Vocabloom?</h3>
+          <p>
+            Vocabloom helps you learn new vocabulary through AI-generated
+            illustrations. Add words, see them come to life as drawings, and
+            review them with spaced repetition.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <h3>Which languages are supported?</h3>
+          <p>
+            Vocabloom supports learning vocabulary in multiple languages. You
+            can choose your target language when setting up the app.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <h3>How do I restore my subscription?</h3>
+          <p>
+            Open Vocabloom, go to Settings, and tap "Restore Purchases." Your
+            subscription will be restored automatically if you have an active
+            plan.
+          </p>
+        </div>
+
+        <div class="faq-item">
+          <h3>How do I delete my account?</h3>
+          <p>
+            You can delete your account from Settings within the app. This will
+            permanently remove all your data.
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <footer>&copy; 2026 Vocabloom</footer>
+  </body>
+</html>
