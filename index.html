@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vocabloom — Support</title>
+    <title>Vocabloom — Learn vocabulary through photos</title>
     <link rel="icon" type="image/png" href="voca.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -57,6 +57,7 @@
       .logo {
         width: 96px;
         height: 96px;
+        border-radius: 22px;
         margin-bottom: 16px;
       }
 
@@ -105,32 +106,48 @@
         text-decoration: underline;
       }
 
-      .faq-item {
+      .features {
+        list-style: none;
+        margin-top: 12px;
+      }
+
+      .features li {
+        font-size: 15px;
+        line-height: 1.6;
+        color: var(--text-secondary);
+        padding: 8px 0;
         border-top: 1px solid var(--border);
-        padding-top: 16px;
+        display: flex;
+        gap: 10px;
+        align-items: baseline;
+      }
+
+      .features li:first-child {
+        border-top: none;
+        padding-top: 0;
+      }
+
+      .dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        flex-shrink: 0;
+        margin-top: 6px;
+      }
+
+      .dot-green { background: var(--voca-green); }
+      .dot-pink { background: var(--voca-pink); }
+      .dot-yellow { background: var(--voca-yellow); }
+      .dot-purple { background: var(--voca-purple); }
+      .dot-orange { background: var(--voca-orange); }
+
+      .nav-links {
+        display: flex;
+        gap: 12px;
         margin-top: 16px;
       }
 
-      .faq-item:first-of-type {
-        border-top: none;
-        padding-top: 0;
-        margin-top: 0;
-      }
-
-      .faq-item h3 {
-        font-size: 15px;
-        font-weight: 700;
-        color: var(--text);
-        margin-bottom: 6px;
-      }
-
-      .faq-item p {
-        font-size: 14px;
-        line-height: 1.6;
-        color: var(--text-secondary);
-      }
-
-      .contact-link {
+      .nav-link {
         display: inline-flex;
         align-items: center;
         gap: 8px;
@@ -141,13 +158,24 @@
         font-size: 15px;
         font-weight: 600;
         text-decoration: none !important;
-        margin-top: 8px;
         transition: opacity 0.2s;
+        flex: 1;
+        justify-content: center;
       }
 
-      .contact-link:hover {
+      .nav-link:hover {
         opacity: 0.9;
         text-decoration: none !important;
+      }
+
+      .nav-link.secondary {
+        background: transparent;
+        border: 1.5px solid var(--border);
+        color: var(--text) !important;
+      }
+
+      .nav-link.secondary:hover {
+        border-color: var(--text-muted);
       }
 
       footer {
@@ -156,66 +184,69 @@
         font-size: 13px;
         color: var(--text-muted);
       }
+
+      footer a {
+        color: var(--text-muted);
+        text-decoration: none;
+      }
+
+      footer a:hover {
+        text-decoration: underline;
+      }
     </style>
   </head>
   <body>
     <main>
       <div class="header">
+        <img src="voca.png" alt="Vocabloom" class="logo" />
         <div class="app-name">Vocabloom</div>
         <div class="tagline">Learn vocabulary through photos</div>
       </div>
 
       <div class="card">
-        <h2>Contact Us</h2>
+        <h2>What is Vocabloom?</h2>
         <p>
-          Have a question, found a bug, or want to share feedback? We'd love to
-          hear from you.
+          Vocabloom is a language-learning app that turns your photos into
+          illustrated vocabulary lessons. Snap a photo of anything around you,
+          and Vocabloom transforms it into a hand-drawn illustration with
+          vocabulary labels in your target language.
         </p>
-        <br />
-        <a href="mailto:hazelinchaos@gmail.com" class="contact-link">
-          Email Support
-        </a>
+        <ul class="features">
+          <li>
+            <span class="dot dot-green"></span>
+            <span>Take a photo and get an AI-generated illustration with vocabulary words</span>
+          </li>
+          <li>
+            <span class="dot dot-pink"></span>
+            <span>Tap any word to see its definition and pronunciation</span>
+          </li>
+          <li>
+            <span class="dot dot-yellow"></span>
+            <span>Save words as flashcards and review with spaced repetition</span>
+          </li>
+          <li>
+            <span class="dot dot-purple"></span>
+            <span>Learn in English, Chinese, French, German, and Italian</span>
+          </li>
+          <li>
+            <span class="dot dot-orange"></span>
+            <span>Share your illustrated vocabulary with friends</span>
+          </li>
+        </ul>
       </div>
 
       <div class="card">
-        <h2>Frequently Asked Questions</h2>
-
-        <div class="faq-item">
-          <h3>What is Vocabloom?</h3>
-          <p>
-            Vocabloom helps you learn new vocabulary through AI-generated
-            illustrations. Add words, see them come to life as drawings, and
-            review them with spaced repetition.
-          </p>
-        </div>
-
-        <div class="faq-item">
-          <h3>Which languages are supported?</h3>
-          <p>
-            Vocabloom supports learning vocabulary in multiple languages. You
-            can choose your target language when setting up the app.
-          </p>
-        </div>
-
-        <div class="faq-item">
-          <h3>How do I restore my subscription?</h3>
-          <p>
-            Open Vocabloom, go to Settings, and tap "Restore Purchases." Your
-            subscription will be restored automatically if you have an active
-            plan.
-          </p>
-        </div>
-
-        <div class="faq-item">
-          <h3>How do I delete my account?</h3>
-          <p>
-            You can delete your account from Settings within the app. This will
-            permanently remove all your data.
-          </p>
+        <div class="nav-links">
+          <a href="/support" class="nav-link">Support</a>
+          <a href="/privacy-policy" class="nav-link secondary">Privacy Policy</a>
         </div>
       </div>
     </main>
 
-    <footer>&copy; 2026 Vocabloom</footer>
+    <footer>
+      &copy; 2026 Vocabloom &nbsp;&middot;&nbsp;
+      <a href="/support">Support</a> &nbsp;&middot;&nbsp;
+      <a href="/privacy-policy">Privacy Policy</a>
+    </footer>
   </body>
 </html>
