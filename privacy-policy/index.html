@@ -46,31 +46,56 @@
       main {
         max-width: 540px;
         width: 100%;
-        padding: 48px 24px 64px;
+        padding: 16px 24px 64px;
       }
 
-      .header {
-        text-align: center;
-        margin-bottom: 48px;
+      /* ---- Navbar ---- */
+      .navbar {
+        width: 100%;
+        max-width: 800px;
+        padding: 16px 24px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
       }
 
-      .header a {
+      .navbar-brand {
+        display: flex;
+        align-items: center;
+        gap: 10px;
         text-decoration: none;
-        color: inherit;
       }
 
-      .app-name {
+      .navbar-brand img {
+        width: 36px;
+        height: 36px;
+        border-radius: 8px;
+      }
+
+      .navbar-brand span {
         font-family: "Caveat", cursive;
-        font-size: 38px;
+        font-size: 22px;
         font-weight: 600;
         color: var(--text);
-        line-height: 1.1;
       }
 
-      .tagline {
-        font-size: 15px;
+      .navbar-links {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+        list-style: none;
+      }
+
+      .navbar-links a {
+        font-size: 14px;
+        font-weight: 600;
         color: var(--text-secondary);
-        margin-top: 4px;
+        text-decoration: none;
+        transition: color 0.2s;
+      }
+
+      .navbar-links a:hover {
+        color: var(--text);
       }
 
       .card {
@@ -169,14 +194,19 @@
     </style>
   </head>
   <body>
-    <main>
-      <div class="header">
-        <a href="/">
-          <div class="app-name">Vocabloom</div>
-          <div class="tagline">Privacy Policy</div>
-        </a>
-      </div>
+    <nav class="navbar">
+      <a href="/" class="navbar-brand">
+        <img src="../voca.png" alt="Vocabloom" />
+        <span>Vocabloom</span>
+      </a>
+      <ul class="navbar-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/support">Support</a></li>
+        <li><a href="/privacy-policy">Privacy Policy</a></li>
+      </ul>
+    </nav>
 
+    <main>
       <div class="card">
         <p class="effective-date">Effective date: July 22, 2026</p>
 

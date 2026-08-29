@@ -43,44 +43,191 @@
         align-items: center;
       }
 
-      main {
-        max-width: 540px;
+      /* ---- Navbar ---- */
+      .navbar {
         width: 100%;
-        padding: 48px 24px 64px;
+        max-width: 800px;
+        padding: 16px 24px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
       }
 
-      .header {
-        text-align: center;
-        margin-bottom: 48px;
+      .navbar-brand {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        text-decoration: none;
       }
 
-      .logo {
-        width: 96px;
-        height: 96px;
-        border-radius: 22px;
+      .navbar-brand img {
+        width: 36px;
+        height: 36px;
+        border-radius: 8px;
+      }
+
+      .navbar-brand span {
+        font-family: "Caveat", cursive;
+        font-size: 22px;
+        font-weight: 600;
+        color: var(--text);
+      }
+
+      .navbar-links {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+        list-style: none;
+      }
+
+      .navbar-links a {
+        font-size: 14px;
+        font-weight: 600;
+        color: var(--text-secondary);
+        text-decoration: none;
+        transition: color 0.2s;
+      }
+
+      .navbar-links a:hover {
+        color: var(--text);
+      }
+
+      .app-store-link {
+        display: inline-block;
+        transition: opacity 0.2s;
+      }
+
+      .app-store-link:hover {
+        opacity: 0.85;
+      }
+
+      .app-store-link img {
+        height: 44px;
+      }
+
+      /* ---- Promo section ---- */
+      .promo {
+        width: 100%;
+        max-width: 800px;
+        padding: 0 24px;
+        margin-bottom: 32px;
+      }
+
+      .promo-inner {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        overflow: hidden;
+        display: flex;
+        align-items: stretch;
+        position: relative;
+      }
+
+      .promo-left {
+        flex: 1;
+        padding: 32px 28px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        position: relative;
+        min-width: 0;
+      }
+
+      .promo-left .sparkle {
+        position: absolute;
+        pointer-events: none;
+      }
+
+      .promo-left .sparkle-a {
+        width: 22px;
+        top: 20px;
+        left: 16px;
+        opacity: 0.6;
+      }
+      .promo-left .sparkle-b {
+        width: 16px;
+        bottom: 68px;
+        right: 12px;
+        opacity: 0.5;
+      }
+
+      .promo-title {
+        font-family: "Caveat", cursive;
+        font-size: 30px;
+        font-weight: 600;
+        color: var(--text);
+        line-height: 1.15;
+        margin-bottom: 8px;
+      }
+
+      .promo-subtitle {
+        font-size: 13px;
+        color: var(--text-secondary);
+        line-height: 1.5;
         margin-bottom: 16px;
       }
 
-      .app-name {
-        font-family: "Caveat", cursive;
-        font-size: 38px;
-        font-weight: 600;
-        color: var(--text);
-        line-height: 1.1;
+      .promo-languages {
+        border-radius: 12px;
+        display: block;
+        width: 100%;
       }
 
-      .tagline {
-        font-size: 15px;
-        color: var(--text-secondary);
-        margin-top: 4px;
+      .promo-download {
+        margin-top: 20px;
+        text-align: center;
       }
 
+      .promo-right {
+        flex: 1;
+        min-width: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+      }
+
+      .promo-illustration {
+        max-width: 100%;
+        max-height: 100%;
+        border-radius: 12px;
+        display: block;
+        object-fit: contain;
+      }
+
+      @media (max-width: 600px) {
+        .promo-inner {
+          flex-direction: column;
+        }
+
+        .promo-left {
+          padding: 28px 24px 20px;
+        }
+
+        .promo-title {
+          font-size: 26px;
+          text-align: center;
+        }
+
+        .promo-subtitle {
+          text-align: center;
+        }
+
+        .promo-right {
+          max-height: 320px;
+        }
+      }
+
+      /* ---- Card ---- */
       .card {
         background: var(--surface);
         border: 1px solid var(--border);
         border-radius: var(--radius);
         padding: 24px;
         margin-bottom: 16px;
+        width: calc(100% - 48px);
+        max-width: 752px;
+        box-sizing: border-box;
       }
 
       .card h2 {
@@ -141,43 +288,7 @@
       .dot-purple { background: var(--voca-purple); }
       .dot-orange { background: var(--voca-orange); }
 
-      .nav-links {
-        display: flex;
-        gap: 12px;
-        margin-top: 16px;
-      }
-
-      .nav-link {
-        display: inline-flex;
-        align-items: center;
-        gap: 8px;
-        background: var(--voca-purple);
-        color: var(--surface) !important;
-        padding: 12px 24px;
-        border-radius: 12px;
-        font-size: 15px;
-        font-weight: 600;
-        text-decoration: none !important;
-        transition: opacity 0.2s;
-        flex: 1;
-        justify-content: center;
-      }
-
-      .nav-link:hover {
-        opacity: 0.9;
-        text-decoration: none !important;
-      }
-
-      .nav-link.secondary {
-        background: transparent;
-        border: 1.5px solid var(--border);
-        color: var(--text) !important;
-      }
-
-      .nav-link.secondary:hover {
-        border-color: var(--text-muted);
-      }
-
+      /* ---- Footer ---- */
       footer {
         text-align: center;
         padding: 24px;
@@ -196,52 +307,84 @@
     </style>
   </head>
   <body>
-    <main>
-      <div class="header">
-        <img src="voca.png" alt="Vocabloom" class="logo" />
-        <div class="app-name">Vocabloom</div>
-        <div class="tagline">Learn vocabulary through photos</div>
-      </div>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <a href="/" class="navbar-brand">
+        <img src="voca.png" alt="Vocabloom" />
+        <span>Vocabloom</span>
+      </a>
+      <ul class="navbar-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/support">Support</a></li>
+        <li><a href="/privacy-policy">Privacy Policy</a></li>
+      </ul>
+    </nav>
 
-      <div class="card">
-        <h2>What is Vocabloom?</h2>
-        <p>
-          Vocabloom is a language-learning app that turns your photos into
-          illustrated vocabulary lessons. Snap a photo of anything around you,
-          and Vocabloom transforms it into a hand-drawn illustration with
-          vocabulary labels in your target language.
-        </p>
-        <ul class="features">
-          <li>
-            <span class="dot dot-green"></span>
-            <span>Take a photo and get an AI-generated illustration with vocabulary words</span>
-          </li>
-          <li>
-            <span class="dot dot-pink"></span>
-            <span>Tap any word to see its definition and pronunciation</span>
-          </li>
-          <li>
-            <span class="dot dot-yellow"></span>
-            <span>Save words as flashcards and review with spaced repetition</span>
-          </li>
-          <li>
-            <span class="dot dot-purple"></span>
-            <span>Learn in English, Chinese, French, German, and Italian</span>
-          </li>
-          <li>
-            <span class="dot dot-orange"></span>
-            <span>Share your illustrated vocabulary with friends</span>
-          </li>
-        </ul>
-      </div>
+    <!-- Features card -->
+    <div class="card" style="margin-top: 16px;">
+      <h2>What is Vocabloom?</h2>
+      <p>
+        Snap a photo of anything around you, and Vocabloom transforms it into
+        a hand-drawn illustration with vocabulary labels in your target
+        language.
+      </p>
+      <ul class="features">
+        <li>
+          <span class="dot dot-green"></span>
+          <span>Take a photo and get an AI-generated illustration with vocabulary words</span>
+        </li>
+        <li>
+          <span class="dot dot-pink"></span>
+          <span>Tap any word to see its definition and pronunciation</span>
+        </li>
+        <li>
+          <span class="dot dot-yellow"></span>
+          <span>Save words as flashcards and review with spaced repetition</span>
+        </li>
+        <li>
+          <span class="dot dot-orange"></span>
+          <span>Share your illustrated vocabulary with friends</span>
+        </li>
+      </ul>
+    </div>
 
-      <div class="card">
-        <div class="nav-links">
-          <a href="/support" class="nav-link">Support</a>
-          <a href="/privacy-policy" class="nav-link secondary">Privacy Policy</a>
+    <!-- Promo: languages + illustration side-by-side -->
+    <div class="promo">
+      <div class="promo-inner">
+        <div class="promo-left">
+          <img src="star.png" alt="" class="sparkle sparkle-a" />
+          <img src="star.png" alt="" class="sparkle sparkle-b" />
+          <div class="promo-title">Learn in the language you love</div>
+          <div class="promo-subtitle">
+            Vocabloom supports multiple languages so you can learn words that
+            fit your world.
+          </div>
+          <img
+            src="languages.png"
+            alt="15+ supported languages"
+            class="promo-languages"
+          />
+          <div class="promo-download">
+            <a
+              href="https://apps.apple.com/ch/app/vocabloom/id6770654523"
+              class="app-store-link"
+            >
+              <img
+                src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+                alt="Download on the App Store"
+              />
+            </a>
+          </div>
+        </div>
+        <div class="promo-right">
+          <img
+            src="good.png"
+            alt="Photo turned into illustrated vocabulary"
+            class="promo-illustration"
+          />
         </div>
       </div>
-    </main>
+    </div>
 
     <footer>
       &copy; 2026 Vocabloom &nbsp;&middot;&nbsp;
